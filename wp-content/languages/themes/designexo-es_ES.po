@@ -1,0 +1,727 @@
+# Translation of Themes - Designexo in Spanish (Spain)
+# This file is distributed under the same license as the Themes - Designexo package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-01-06 09:57:29+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: es\n"
+"Project-Id-Version: Themes - Designexo\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Designexo is a fully modern and high-quality WordPress theme for creating architects and interior design websites. The theme perfectly suited for architecture, interior design, decoration, business, furniture, home decor, construction, corporate, agency, business promotion, industries, Beauty & spa salons, photography, gym, blog, travel agency and many other websites compatible, You will have lots of options to consider. As well as sophisticated plus it has some exotic features like customization and clean code, advanced typography, sticky menu, logo upload, header image, Bootstrap 4 framework, built with SEO in mind, and theme info area besides being Mobile ready, translation ready (WPML, Polylang) and it's built to be beautiful on all screen sizes. This theme supports the best Elementor page builder to create, edit and updates page designs as per the requirement. Designexo also supports popular free and premium WordPress plugins such as Elementor, Yoast SEO, WooCommerce, Contact Form 7, Jetpack, Google Analytics and much more. Check the demo of Designexo Pro https://themearile.com/designexo-pro-theme/."
+msgstr "Designexo es un tema de WordPress totalmente moderno y de alta calidad para crear webs de arquitectos y diseñadores de interiores. El tema es perfectamente adecuado para arquitectura, diseño de interiores, decoración, negocios, muebles, decoración del hogar, construcción, corporativo, agencia, promoción de negocios, industrias, salones de belleza y spa, fotografía, gimnasio, blog, agencia de viajes y muchas otras webs compatibles. Tendrás muchas opciones a considerar. Además de sofisticado tiene algunas características exóticas como personalización y código limpio, tipografía avanzada, menú fijo, subida de logo, imagen de cabecera, framework Bootstrap 4, construido pensando en el SEO, y área de información del tema además de estar preparado para móviles, preparado para traducción (WPML, Polylang) y está construido para ser bonito en todos los tamaños de pantalla. Este tema es compatible con el mejor maquetador de páginas Elementor para crear, editar y actualizar diseños de páginas según los requisitos. Designexo también es compatible con los plugins de WordPress gratuitos y premium más populares, como Elementor, Yoast SEO, WooCommerce, Contact Form 7, Jetpack, Google Analytics y muchos más. Consulta la demo de Designexo Pro https://themearile.com/designexo-pro-theme/."
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Designexo"
+msgstr "Designexo"
+
+#: template-parts/content-none.php:42
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Parece que no encontramos lo que estás buscando. Puede que una búsqueda te ayude."
+
+#: template-parts/content-none.php:35
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Lo siento, pero nada coincide con tus términos de búsqueda. Por favor, prueba de nuevo con algunas palabras clave diferentes."
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:22
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "¿Preparado para publicar tu primera entrada? <a href=\"%1$s\">Primeros pasos aquí</a>."
+
+#: template-parts/content.php:42
+msgid "Featured"
+msgstr "Destacado"
+
+#: template-parts/content-page.php:22 template-parts/content.php:52
+msgid "Pages:"
+msgstr "Páginas:"
+
+#: template-parts/site-navbar.php:12
+msgid "Toggle navigation"
+msgstr "Alternar la navegación"
+
+#: template-parts/content-single.php:39 template-parts/content.php:44
+msgid ", "
+msgstr ", "
+
+#: template-parts/content-single.php:37 template-parts/content.php:39
+msgid "by "
+msgstr "por "
+
+#: functions.php:129
+msgid "WooCommerce Sidebar"
+msgstr "Barra lateral de WooCommerce"
+
+#: functions.php:125
+msgid "Footer Sidebar Four"
+msgstr "Barra lateral del pie de página cuatro"
+
+#: functions.php:124
+msgid "Footer Sidebar Three"
+msgstr "Barra lateral del pie de página tres"
+
+#: functions.php:123
+msgid "Footer Sidebar Two"
+msgstr "Barra lateral del pie de página dos"
+
+#: functions.php:122
+msgid "Footer Sidebar One"
+msgstr "Barra lateral del pie de página uno"
+
+#: functions.php:121
+msgid "Sidebar Widget Area"
+msgstr "Área de widgets de la barra lateral"
+
+#: functions.php:48
+msgid "Primary"
+msgstr "Principal"
+
+#. Template Name of the theme
+msgid "Frontpage"
+msgstr "Portada"
+
+#. Template Name of the theme
+msgid "Builder Page"
+msgstr "Página del maquetador"
+
+#: inc/class-bootstrap-navwalker.php:207
+msgid "Add a menu"
+msgstr "Añadir un menú"
+
+#. translators: 1: welcome page link starting html tag, 2: welcome page link
+#. ending html tag.
+#: inc/template-tags.php:366
+msgid "Get started with %1$s"
+msgstr "Primeros pasos con %1$s"
+
+#: inc/template-tags.php:360
+msgid "To take full advantage of all the features of this theme, please install and activate the <strong>Arile Extra</strong> plugin, then enjoy this theme."
+msgstr "Para aprovechar al máximo todas las características de este tema, por favor instala y activa el plugin <strong>Arile Extra</strong>."
+
+#. translators: 1: welcome page link starting html tag, 2: welcome page link
+#. ending html tag.
+#: inc/template-tags.php:356
+msgid "Welcome! Thank you for choosing %1$s!"
+msgstr "¡Bienvenido! ¡Gracias por elegir %1$s!"
+
+#: inc/template-tags.php:349
+msgid "Theme Screenshot"
+msgstr "Captura de pantalla del tema"
+
+#: inc/template-tags.php:208
+msgid "Error 404"
+msgstr "Error 404"
+
+#: inc/template-tags.php:171
+msgid "Archive by category"
+msgstr "Archivo por categoría"
+
+#: inc/template-tags.php:166 inc/template-tags.php:169
+msgid "Home"
+msgstr "Inicio"
+
+#. translators: %1$s %2$s: search
+#: inc/template-tags.php:130
+msgid "Search results for"
+msgstr "Resultados de búsqueda para"
+
+#. translators: %1$s: 404
+#: inc/template-tags.php:123
+msgid "404"
+msgstr "404"
+
+#. translators: %1$s %2$s: WooCommerce
+#: inc/template-tags.php:113
+msgid "Shop"
+msgstr "Tienda"
+
+#. translators: %1$s %2$s: tag
+#: inc/template-tags.php:110
+msgid "Tag"
+msgstr "Etiqueta"
+
+#. translators: %1$s %2$s: category
+#: inc/template-tags.php:107
+msgid "Category"
+msgstr "Categoría"
+
+#. translators: %1$s %2$s: author
+#: inc/template-tags.php:104
+msgid "All posts by"
+msgstr "Todas las entradas de"
+
+#. translators: %1$s %2$s: day
+#. translators: %1$s %2$s: month
+#. translators: %1$s %2$s: year
+#: inc/template-tags.php:95 inc/template-tags.php:98 inc/template-tags.php:101
+msgid "Archives"
+msgstr "Archivos"
+
+#. translators: %1$s %2$s: day
+#. translators: %1$s %2$s: month
+#. translators: %1$s %2$s: year
+#. translators: %1$s %2$s: author
+#. translators: %1$s %2$s: category
+#. translators: %1$s %2$s: tag
+#. translators: %1$s %2$s: WooCommerce
+#. translators: %1$s %2$s: search
+#: inc/template-tags.php:95 inc/template-tags.php:98 inc/template-tags.php:101
+#: inc/template-tags.php:104 inc/template-tags.php:107
+#: inc/template-tags.php:110 inc/template-tags.php:113
+#: inc/template-tags.php:130
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#: inc/template-tags.php:76 template-parts/content-single.php:46
+#: template-parts/content.php:51
+msgid "Read More"
+msgstr "Leer más"
+
+#: inc/template-tags.php:59
+msgid "Your comment is awaiting moderation."
+msgstr "Tu comentario está pendiente de moderación."
+
+#: inc/template-tags.php:51
+msgid "at"
+msgstr "a las"
+
+#: inc/customizer/designexo-panels-and-sections.php:135
+msgid "Headings H6"
+msgstr "Encabezados H6"
+
+#: inc/customizer/designexo-panels-and-sections.php:129
+msgid "Headings H5"
+msgstr "Encabezados H5"
+
+#: inc/customizer/designexo-panels-and-sections.php:123
+msgid "Headings H4"
+msgstr "Encabezados H4"
+
+#: inc/customizer/designexo-panels-and-sections.php:117
+msgid "Headings H3"
+msgstr "Encabezados H3"
+
+#: inc/customizer/designexo-panels-and-sections.php:111
+msgid "Headings H2"
+msgstr "Encabezados H2"
+
+#: inc/customizer/designexo-panels-and-sections.php:105
+msgid "Headings H1"
+msgstr "Encabezados H1"
+
+#: inc/customizer/designexo-panels-and-sections.php:98
+msgid "Base Typography"
+msgstr "Tipografía base"
+
+#: inc/customizer/designexo-panels-and-sections.php:85
+msgid "Typography"
+msgstr "Tipografía"
+
+#: inc/customizer/designexo-panels-and-sections.php:67
+msgid "Footer Widgets"
+msgstr "Widgets del pie de página"
+
+#: inc/customizer/designexo-panels-and-sections.php:61
+msgid "Footer"
+msgstr "Pie de página "
+
+#: inc/customizer/designexo-panels-and-sections.php:45
+msgid "Blog"
+msgstr "Blog"
+
+#: inc/customizer/designexo-panels-and-sections.php:36
+msgid "Menu"
+msgstr "Menú"
+
+#: inc/customizer/designexo-panels-and-sections.php:27
+msgid "Header"
+msgstr "Cabecera"
+
+#: inc/customizer/designexo-panels-and-sections.php:19
+#: inc/customizer/designexo-panels-and-sections.php:51
+msgid "General"
+msgstr "General"
+
+#: inc/customizer/designexo-panels-and-sections.php:12
+msgid "Theme Options"
+msgstr "Opciones del tema"
+
+#: inc/customizer/customizer-notice/designexo-notify-plugin.php:23
+msgid "Deactivate"
+msgstr "Desactivar "
+
+#: inc/customizer/customizer-notice/designexo-notify-plugin.php:22
+msgid "Activate"
+msgstr "Activar"
+
+#: inc/customizer/customizer-notice/designexo-notify-plugin.php:21
+msgid "Install and Activate"
+msgstr "Instalar y activar"
+
+#: inc/customizer/customizer-notice/designexo-notify-plugin.php:20
+msgid "Recommended Plugin"
+msgstr "Plugin recomendado"
+
+#: inc/customizer/customizer-notice/designexo-notify-plugin.php:19
+msgid "Recommended Actions"
+msgstr "Acciones recomendadas"
+
+#. translators: %s: plugin name
+#: inc/customizer/customizer-notice/designexo-notify-plugin.php:14
+msgid "If you want to show all the features and business sections of the FrontPage. please install and activate %s plugin"
+msgstr "Si quieres mostrar todas las características y secciones comerciales de la portada, instala y activa el plugin %s"
+
+#: inc/customizer/designexo-customizer-options.php:152
+#: inc/customizer/designexo-panels-and-sections.php:74
+msgid "Footer Copyright"
+msgstr "Copyright del pie de página"
+
+#: inc/customizer/designexo-customizer-options.php:59
+msgid "You can enter font-size in px or rem "
+msgstr "Puedes escribir el tamaño de fuente en px o rem "
+
+#: inc/customizer/designexo-customizer-options.php:58
+msgid "Font Size"
+msgstr "Tamaño de la fuente"
+
+#: inc/customizer/designexo-customizer-options.php:43
+#: inc/customizer/designexo-customizer-options.php:70
+#: inc/customizer/designexo-customizer-options.php:83
+#: inc/customizer/designexo-customizer-options.php:96
+#: inc/customizer/designexo-customizer-options.php:109
+#: inc/customizer/designexo-customizer-options.php:122
+#: inc/customizer/designexo-customizer-options.php:135
+msgid "Font Family"
+msgstr "Familia de fuentes"
+
+#: inc/customizer/designexo-customizer-options.php:32
+msgid "You can Upload the Standrad size of logo (210px*39px)"
+msgstr "Puedes subir el tamaño estándar del logo (210px*39px)"
+
+#: inc/customizer/designexo-customizer-options.php:31
+msgid "Set Sticky Bar Logo"
+msgstr "Establecer el logo de la barra fija"
+
+#: inc/customizer/controls/code/designexo-customize-upgrade-control.php:36
+msgid "and get the other pro features."
+msgstr "y obtén otras características pro."
+
+#: inc/customizer/controls/code/designexo-customize-slider-control.php:70
+msgid "Reset"
+msgstr "Restablecer"
+
+#: inc/customizer/controls/code/designexo-customize-typography-control.php:50
+msgid "Google Fonts"
+msgstr "Google Fonts"
+
+#: inc/customizer/controls/code/designexo-customize-typography-control.php:39
+msgid "Standard Fonts"
+msgstr "Fuentes estándar"
+
+#: inc/customizer/controls/code/designexo-customize-plugin-control.php:31
+msgid "Share a Good Review"
+msgstr "Deja una buena reseña"
+
+#: inc/customizer/controls/code/designexo-customize-plugin-control.php:27
+msgid "Free Vs Pro Features"
+msgstr "Características Gratis vs Pro"
+
+#: inc/customizer/controls/code/designexo-customize-plugin-control.php:25
+msgid "Get Full Support"
+msgstr "Obtén soporte completo"
+
+#: inc/customizer/controls/code/designexo-customize-plugin-control.php:23
+msgid "View Documentation"
+msgstr "Ver la documentación"
+
+#: inc/customizer/controls/code/designexo-customize-plugin-control.php:11
+#: inc/customizer/controls/code/designexo-customize-plugin-control.php:29
+msgid "Upgrade to Pro"
+msgstr "Actualiza a Pro"
+
+#: inc/customizer/controls/code/designexo-customize-base-control.php:30
+msgid "Color value"
+msgstr "Valor del color"
+
+#: inc/customizer/controls/code/designexo-customize-base-control.php:29
+msgid "Select Color"
+msgstr "Seleccionar el color"
+
+#: inc/customizer/controls/code/designexo-customize-base-control.php:28
+msgid "Select default color"
+msgstr "Seleccionar el color por defecto"
+
+#: inc/customizer/controls/code/designexo-customize-base-control.php:27
+msgid "Default"
+msgstr "Por defecto"
+
+#: inc/customizer/controls/code/designexo-customize-base-control.php:26
+msgid "Clear color"
+msgstr "Vaciar el color"
+
+#: inc/customizer/controls/code/designexo-customize-base-control.php:25
+msgid "Clear"
+msgstr "Vaciar"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:629
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:662
+msgid "Add Icon"
+msgstr "Añadir un icono"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:624
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:654
+msgid "Remove Icon"
+msgstr "Eliminar icono"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:607
+msgid "Social icons"
+msgstr "Iconos de redes sociales"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:594
+msgid "Image type"
+msgstr "Tipo de imagen"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:584
+msgid "Center"
+msgstr "Centro"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:580
+msgid "Right"
+msgstr "Derecha"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:576
+msgid "Left"
+msgstr "Izquierda"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:572
+msgid "Slide Content Format"
+msgstr "Formato de contenido del carrusel"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:563
+msgid "Upload Image"
+msgstr "Subir una imagen"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:560
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:598
+msgid "Image"
+msgstr "Imagen"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:543
+msgid "//fontawesome.io/icons/"
+msgstr "//fontawesome.io/icons/"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:542
+msgid "Note: Some icons may not be displayed here. You can see the full list of icons at %1$s."
+msgstr "Nota: algunos iconos no se muestran aquí. Puedes ver la lista completa de iconos en %1$s."
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:537
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:597
+msgid "Icon"
+msgstr "Icono"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:528
+msgid "Yes"
+msgstr "Sí"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:525
+msgid "No"
+msgstr "No"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:521
+msgid "Open link in new tab"
+msgstr "Abrir el enlace en una nueva pestaña"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:367
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:486
+msgid "Delete field"
+msgstr "Borrar el campo"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:351
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:475
+msgid "Designation"
+msgstr "Denominación"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:343
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:466
+msgid "Shortcode"
+msgstr "Shortcode "
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:333
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:397
+msgid "Color"
+msgstr "Color"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:309
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:455
+msgid "Video Url"
+msgstr "URL del vídeo"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:290
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:437
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:621
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:643
+msgid "Link"
+msgstr "Enlace"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:279
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:427
+msgid "Button Text"
+msgstr "Texto del botón"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:270
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:419
+msgid "Text"
+msgstr "Texto"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:263
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:412
+msgid "Subtitle"
+msgstr "Subtítulo"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:38
+msgid "Customizer Repeater"
+msgstr "Repetidor del personalizador"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:33
+msgid "Add new field"
+msgstr "Añadir un campo nuevo"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:599
+#: inc/customizer/customizer-settings/designexo-customize-base-customizer-settings.php:74
+msgid "None"
+msgstr "Ninguno"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:135
+msgid "Logo Width"
+msgstr "Anchura del logotipo"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:100
+msgid "Single Blog Pages"
+msgstr "Páginas de blog individuales"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:85
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:113
+msgid "Layout"
+msgstr "Diseño"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:71
+msgid "Archive Blog Pages"
+msgstr "Páginas del archivo del blog"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:61
+msgid "Meta Date Enable/Disable"
+msgstr "Activar/desactivar metadatos de fecha"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:48
+msgid "Content"
+msgstr "Contenido"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:47
+msgid "Meta"
+msgstr "Medadatos"
+
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:256
+#: inc/customizer/customizer-repeater/class/customizer-repeater-control.php:405
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:46
+msgid "Title"
+msgstr "Título"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:43
+msgid "Drag & Drop post items to re-arrange the order and also hide and show items as per the need by clicking on the eye icon."
+msgstr "Arrastra y suelta los elementos de la entrada para reorganizar el orden y también para ocultar y mostrar elementos según te convenga haciendo clic en el icono del ojo."
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-blog-general-customizer-settings.php:26
+msgid "Blog/Archive/Single"
+msgstr "Blog/Archivo/Individual"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-typography-customizer-settings.php:32
+#: inc/customizer/designexo-panels-and-sections.php:91
+msgid "Enable Typography"
+msgstr "Activar tipografía"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-page-header-customizer-settings.php:56
+msgid "Background color"
+msgstr "Color de fondo"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-page-header-customizer-settings.php:42
+msgid "Page Header Enable/Disable"
+msgstr "Activar/desactivar cabecera de página"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-page-header-customizer-settings.php:29
+#: inc/customizer/designexo-customizer-options.php:21
+msgid "Page Header"
+msgstr "Cabecera de página"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-footer-copyright-customizer-settings.php:29
+msgid "Footer Copyright Enable/Disable"
+msgstr "Activar/desactivar copyright de pie de página"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-menu-bar-customizer-settings.php:46
+msgid "Static"
+msgstr "Estático"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-menu-bar-customizer-settings.php:45
+msgid "Sticky"
+msgstr "Fija"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-menu-bar-customizer-settings.php:42
+msgid "Menu Style"
+msgstr "Estilo del menú"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-menu-bar-customizer-settings.php:27
+msgid "Menu Settings"
+msgstr "Ajustes del menú"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-footer-widget-customizer-settings.php:48
+#: inc/customizer/customizer-settings/theme-settings/designexo-menu-bar-customizer-settings.php:65
+msgid "Container Full"
+msgstr "Contenedor completo"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-footer-widget-customizer-settings.php:47
+#: inc/customizer/customizer-settings/theme-settings/designexo-menu-bar-customizer-settings.php:64
+msgid "Container"
+msgstr "Contenedor"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-footer-widget-customizer-settings.php:44
+#: inc/customizer/customizer-settings/theme-settings/designexo-menu-bar-customizer-settings.php:61
+msgid "Container Width"
+msgstr "Anchura del contenedor"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-footer-widget-customizer-settings.php:30
+msgid "Footer Widget Area Enable/Disable"
+msgstr "Activar/desactivar el área de widgets del pie de página"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-general-customizer-settings.php:42
+msgid "Site Animation Enable/Disable"
+msgstr "Activar/Desactivar la animación del sitio"
+
+#: inc/customizer/customizer-settings/theme-settings/designexo-general-customizer-settings.php:29
+msgid "General Settings"
+msgstr "Ajustes generales"
+
+#: inc/customizer/customizer-notice/designexo-customizer-notify.php:113
+msgid "Activating"
+msgstr "Activando"
+
+#: inc/metabox.php:38
+msgid "Choose Sidebar Template for the Default Page Templates"
+msgstr "Elige una plantilla de barra lateral para las plantillas de página por defecto"
+
+#: inc/metabox.php:10
+msgid "Sidebar Layout"
+msgstr "Diseño de la barra lateral"
+
+#: searchform.php:4
+msgid "Go"
+msgstr "Ir"
+
+#: searchform.php:2
+msgid "Search"
+msgstr "Buscar"
+
+#: footer.php:14 inc/customizer/designexo-customizer-options.php:147
+msgid "Copyright &copy; 2025 | Powered by <a href=\"//wordpress.org/\">WordPress</a> <span class=\"sep\"> | </span> Designexo theme by <a target=\"_blank\" href=\"//themearile.com/\">ThemeArile</a>"
+msgstr "Copyright &copy; 2025 | Funciona con <a href=\"//wordpress.org/\">WordPress</a> <span class=\"sep\"> | </span> Tema Designexo de <a target=\"_blank\" href=\"//themearile.com/\">ThemeArile</a>"
+
+#: header.php:26
+msgid "Skip to content"
+msgstr "Saltar al contenido"
+
+#: 404.php:22
+msgid "Go to Home"
+msgstr "Ir al Inicio"
+
+#: 404.php:20
+msgid "OOPS, SORRY WE CAN'T FIND THAT PAGE !"
+msgstr "¡VAYA, NO PODEMOS ENCONTRAR ESA PÁGINA!"
+
+#: comments.php:69
+msgid "Leave a Reply"
+msgstr "Deja una respuesta"
+
+#: comments.php:67
+msgid "Submit"
+msgstr "Enviar"
+
+#: comments.php:65
+msgid "Logout"
+msgstr "Desconectar"
+
+#: comments.php:65
+msgid "Log out of this account"
+msgstr "Salir de esta cuenta"
+
+#: comments.php:65
+msgid "Logged in as"
+msgstr "Conectado como"
+
+#: comments.php:63
+msgid "Comment"
+msgstr "Comentario"
+
+#: comments.php:55
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: comments.php:54
+msgid "Name"
+msgstr "Nombre"
+
+#. translators: %1$s %2$s: logged in
+#: comments.php:48
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment"
+msgstr "Debes estar <a href=\"%s\">conectado</a> para publicar un comentario"
+
+#: comments.php:38
+msgid "Newer Comments &rarr;"
+msgstr "Comentarios recientes &rarr;"
+
+#: comments.php:37
+msgid "&larr; Older Comments"
+msgstr "&larr; Comentarios anteriores"
+
+#: comments.php:36
+msgid "Comment navigation"
+msgstr "Navegación por los comentarios"
+
+#: comments.php:26
+msgid "% comments"
+msgstr "% comentarios"
+
+#: comments.php:26
+msgid "One comment"
+msgstr "Un comentario"
+
+#: comments.php:26
+msgid "No Comments"
+msgstr "Sin comentarios"
+
+#: comments.php:20
+msgid "This post is password protected. Enter the password to view any comments."
+msgstr "Esta entrada está protegida por contraseña. Introduce la contraseña para ver los comentarios."
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://themearile.com"
+msgstr "https://themearile.com"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "ThemeArile"
+msgstr "ThemeArile"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://themearile.com/designexo-theme/"
+msgstr "https://themearile.com/designexo-theme/"
